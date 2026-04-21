@@ -8,7 +8,7 @@ grpcio-tools>=1.51.0
 protobuf>=3.20.0
 
 # Core dependencies (reduced - no local model needed)
-torch>=2.0.0,<2.1.0  # Still needed for audio tensor operations (Python 3.8 compatible)
+torch>=2.0.0,<2.12.0  # Still needed for audio tensor operations (Python 3.8 compatible)
 torchaudio>=2.0.0,<2.1.0  # For audio processing (Python 3.8 compatible)
 numpy>=1.21.0,<1.25.0
 
